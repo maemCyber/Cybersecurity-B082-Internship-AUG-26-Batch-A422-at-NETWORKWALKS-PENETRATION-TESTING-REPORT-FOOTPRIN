@@ -461,3 +461,71 @@ Example:
 Nmap performs active network reconnaissance. Only scan **systems that are explicitly authorized within the lab scope**.
 
 > Nmap tells us what is exposed. Our job is to understand why it is exposed.
+
+# 🟢 ZENMAP
+
+| Command / Action                     | Explanation                                                 |
+| ------------------------------------ | ----------------------------------------------------------- |
+| 🔵 **Target: `example.com`**         | Specifies the authorized target that will be analyzed.      |
+| 🔵 **Profile: `Regular Scan`**       | Performs a basic Nmap scan through the graphical interface. |
+| 🔵 **Profile: `Intense Scan`**       | Performs a more detailed scan using several Nmap options.   |
+| 🔵 **Profile: `Intense Scan + UDP`** | Performs a broader scan that also checks UDP services.      |
+| 🔵 **Profile: `Quick Scan`**         | Performs a faster scan against common ports.                |
+
+## What Does Zenmap Do?
+
+**Zenmap** is the official graphical interface for Nmap.
+
+Instead of entering Nmap commands directly in a terminal, Zenmap allows us to configure and visualize scans through a graphical interface.
+
+It can display:
+
+* Open ports
+* Detected services
+* Service versions
+* Scan output
+* Host information
+* Network topology
+
+## 1. Regular Scan
+
+🔵 **Target:** `example.com`
+🔵 **Profile:** `Regular Scan`
+
+This performs a basic Nmap scan and provides an initial overview of the target's exposed services.
+
+## 2. Intense Scan
+
+🔵 **Target:** `example.com`
+🔵 **Profile:** `Intense Scan`
+
+This profile performs a more detailed scan and collects additional information about the target.
+
+## 3. Intense Scan + UDP
+
+🔵 **Target:** `example.com`
+🔵 **Profile:** `Intense Scan + UDP`
+
+This profile also examines UDP services, providing a broader view of the network exposure.
+
+## 4. Quick Scan
+
+🔵 **Target:** `example.com`
+🔵 **Profile:** `Quick Scan`
+
+This profile is useful when we need a faster initial overview of commonly exposed ports.
+
+## 📋 What Should We Record?
+
+For every Zenmap scan, record:
+
+* Target
+* Scan profile
+* Open ports
+* Detected services
+* Versions
+* Interesting results
+* Screenshots of the scan output
+
+> **Zenmap gives us the graphical view; Nmap gives us the scanning engine.**
+
